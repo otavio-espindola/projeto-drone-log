@@ -1,2 +1,3 @@
 # Project exclude paths
 /rec-dronelog-adap-main/target/
+.idea/
